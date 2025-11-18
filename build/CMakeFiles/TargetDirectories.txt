@@ -1,0 +1,4 @@
+/home/yyxie/dynamicLoadLib/build/CMakeFiles/sample_plugin.dir
+/home/yyxie/dynamicLoadLib/build/CMakeFiles/main.dir
+/home/yyxie/dynamicLoadLib/build/CMakeFiles/edit_cache.dir
+/home/yyxie/dynamicLoadLib/build/CMakeFiles/rebuild_cache.dir
